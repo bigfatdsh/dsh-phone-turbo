@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-12-03T11:45:38.437Z",
+  "tools": {
+    "android_shell": {
+      "fingerprint": "235c232d29b8221c"
+    },
+    "apps": {
+      "fingerprint": "d016d96bc3d94c58"
+    },
+    "clipboard": {
+      "fingerprint": "d13caea57ffbec16"
+    },
+    "collect": {
+      "fingerprint": "a19175cef8602af9"
+    },
+    "diagnostics": {
+      "fingerprint": "c74117d185dad844"
+    },
+    "handoff": {
+      "fingerprint": "2dfd7ee00f33fdde"
+    },
+    "intent": {
+      "fingerprint": "f6b65ea34a4c40b3"
+    },
+    "key": {
+      "fingerprint": "fe61be11cc61c213"
+    },
+    "notify": {
+      "fingerprint": "4c4a295d5e8fcaaf"
+    },
+    "open": {
+      "fingerprint": "765d9914309d52cb"
+    },
+    "screen": {
+      "fingerprint": "e830d441660e4414"
+    },
+    "scroll": {
+      "fingerprint": "95c7748fe7757684"
+    },
+    "tap": {
+      "fingerprint": "18b6f77b6c115b6d"
+    },
+    "tap_xy": {
+      "fingerprint": "bcec591cd6a2fdd9"
+    },
+    "type": {
+      "fingerprint": "6d9adcd85312a2cc"
+    }
+  }
+}

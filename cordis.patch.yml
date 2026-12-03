@@ -1,0 +1,8 @@
+# dsh-phone-turbo — host-side screen-operation optimizer.
+#
+# One root row is enough: apply() also attaches to every agent scope itself,
+# because tools/pre-execute and tools/post-execute are dispatched through the
+# agent scope (same reason dsh-tool-token-optimizer does it).
+- insert:
+    - id: dsh-phone-turbo
+      name: dsh-phone-turbo

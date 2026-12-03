@@ -1,0 +1,18 @@
+{
+ "timestamp": "2026-12-03T19:30:00+08:00",
+ "device": "OPPO OPD2515 / Android 17 / App 1.2.0",
+ "screenLatencyMs": [
+  200,
+  137,
+  38,
+  20,
+  21
+ ],
+ "accuracyLive": true,
+ "reuseLive": false,
+ "planLive": true,
+ "healLive": true,
+ "notes": "Real screens s55/s57/s61/s62 were read and compacted live; stale tap s61#15 -> s62#19 succeeded (healed:1). phone_plan executed open 时钟 + screen in one call and returned s66 (planLive). A direct screen after a plan hit the app's screen lease; the plugin now routes raw calls through a one-step plan, but that path needs a fresh turn to verify. Cache hit was observed once but the first synthetic result lacked a lossless value; fixed, reuse not yet re-verified.",
+ "contractLive": true,
+ "rollbackLive": true
+}

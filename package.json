@@ -1,0 +1,38 @@
+{
+  "name": "dsh-phone-turbo",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "dsh-go 手机屏幕操作提速与省 token：过期元素自动改指最新屏幕、屏幕文本无损压缩、重复截图去重。",
+  "license": "MIT",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./text": "./lib/text.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "lib",
+    "contract",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "bench": "node bench/replay.mjs",
+    "score": "node bench/score.mjs",
+    "contract": "node bench/contract.mjs",
+    "contract:update": "node bench/contract.mjs --update",
+    "check": "node --test \"test/*.test.js\" && node bench/contract.mjs && node bench/score.mjs"
+  },
+  "meta": {
+    "title": "手机屏幕操作提速 Phone Screen Turbo",
+    "description": "过期屏幕编号在发往 App 前改指最新屏幕；屏幕文本去掉固定缩进与样板行；连续相同截图只留文字说明。不改工具名、不加工具 schema。"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

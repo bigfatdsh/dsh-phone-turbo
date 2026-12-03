@@ -1,0 +1,55 @@
+
+> dsh-phone-turbo@1.1.0 check
+> node --test "test/*.test.js" && node bench/contract.mjs && node bench/score.mjs
+
+✔ contract snapshot covers every tool the plugin assumes (0.631927ms)
+✔ checkToolPresence is green for the complete catalog (0.505261ms)
+✔ checkToolPresence names every missing tool instead of failing silent (0.168802ms)
+✔ a schema or description change changes the fingerprint (0.275885ms)
+✔ the exported version matches package.json (4.838073ms)
+✔ DSH_PHONE_TURBO=0 is a clean rollback: no hooks, no tools (73.806511ms)
+✔ runPlan opens, resolves a label, taps, and returns the final screen (2.412292ms)
+✔ runPlan stops on failure unless the step is optional (0.58526ms)
+✔ runPlan scrolls until the text appears (0.34ms)
+✔ runPlan rejects an empty or oversized plan safely (2.653386ms)
+✔ apply registers both hooks without throwing (2.909323ms)
+✔ pre-execute rewrites a stale tap before the bridge sees it (3.654115ms)
+✔ pre-execute leaves an ambiguous or cross-app action alone (2.38349ms)
+✔ post-execute compacts text and keeps the decision (1.160364ms)
+✔ compactContent drops a repeated screenshot but never the text (0.29125ms)
+✔ tools/execute reuses a just-seen screen without another capture (0.674531ms)
+✔ tools/execute still dispatches after an action invalidates the cache (0.553594ms)
+✔ decorateError replaces [object Object] with the underlying message (0.365156ms)
+✔ decorateError names the last app and the newest screen (0.319791ms)
+✔ compaction fails open on a malformed result (0.623073ms)
+✔ decorateError fails open on a circular error object (0.347656ms)
+✔ parseScreen keeps every element id and role (1.817552ms)
+✔ compactScreenText is lossless for every recorded screen (7.019167ms)
+✔ compactScreenText halves indentation and drops the timestamp (0.359479ms)
+✔ compactScreenText refuses output that loses an id (0.211094ms)
+✔ normalizeLabel removes state and coordinates only (0.291771ms)
+✔ resolveElement prefers an exact role+label match (0.295261ms)
+✔ resolveElement returns null when the label is ambiguous (0.134114ms)
+✔ healArguments re-points a stale tap at the newest screen (0.238229ms)
+✔ healArguments never crosses apps or guesses an ambiguous label (0.18625ms)
+✔ imageIdsOf and textOf handle mixed content (0.247396ms)
+✔ splitRole keeps unknown roles in the label (0.119479ms)
+✔ healScrollArguments re-points a stale scroll at the newest list (0.445417ms)
+ℹ tests 33
+ℹ suites 0
+ℹ pass 33
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 200.673177
+contract: 15 tools, in sync
+dsh-phone-turbo 打分
+────────────────────────────────────────────────────────────────
+省 token  20.8 / 30  文本 -22.2%，截图重复 1/3
+提速        20 / 25  计划 已实测，复用 未实测，过期改指 已实测
+准确        25 / 25  33 项测试，实屏 已核对
+架构        20 / 20  契约 已核，回滚 已核，无依赖、热重载
+────────────────────────────────────────────────────────────────
+总分     85.8 / 100
+达到交付线。
