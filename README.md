@@ -16,7 +16,7 @@ dsh-go 手机屏幕操作的 Host 侧加速层。不改 App、不改工具名、
 ## 安装与热重载
 
 ```bash
-dsh plugin --profile web add link:/root/开发/dsh-phone-turbo
+dsh plugin --profile web add link:"$PWD"
 ```
 
 已装进 `web` profile。引擎不重启时，在 设置 → 插件 里把 `dsh-phone-turbo` 关一次再开，Host 会热重载并推送新工具 schema。
@@ -45,7 +45,7 @@ node bench/contract.mjs --update  # 人工确认后接受新契约
 ## 测试与测评
 
 ```bash
-cd /root/开发/dsh-phone-turbo
+cd dsh-phone-turbo
 npm run check   # 33 项测试 + 两端契约 + 打分（低于 85 exit 1）
 ```
 
